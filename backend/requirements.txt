@@ -1,0 +1,16 @@
+
+# API server packages (deployment pins; not installed in the notebook environment)
+flask==3.1.3
+Werkzeug==3.1.8
+gunicorn==26.2.0
+
+# RAG packages matched to the local notebook environment
+requests==2.34.2
+langchain-huggingface==1.2.2
+langchain-community==0.4.2
+langchain-openai==1.6.1
+sentence-transformers==5.7.0
+faiss-cpu==1.15.0
+transformers==4.49.0
+numpy==1.26.4
+torch==2.2.2
